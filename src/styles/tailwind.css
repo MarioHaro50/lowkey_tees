@@ -1,0 +1,73 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Core Colors */
+    --color-background: #FAFAFA; /* warm off-white */
+    --color-foreground: #1F2937; /* rich dark gray */
+    --color-card: #FFFFFF; /* pure white */
+    --color-card-foreground: #1F2937; /* rich dark gray */
+    --color-popover: #FFFFFF; /* pure white */
+    --color-popover-foreground: #1F2937; /* rich dark gray */
+    --color-muted: #F3F4F6; /* light gray */
+    --color-muted-foreground: #9CA3AF; /* balanced gray */
+    --color-border: #E5E7EB; /* minimal border gray */
+    --color-input: #FFFFFF; /* pure white */
+    --color-ring: #D4AF37; /* refined gold */
+
+    /* Brand Colors */
+    --color-primary: #2C2C2C; /* deep charcoal */
+    --color-primary-foreground: #FFFFFF; /* white */
+    --color-secondary: #6B7280; /* mid-tone gray */
+    --color-secondary-foreground: #FFFFFF; /* white */
+    --color-accent: #D4AF37; /* refined gold */
+    --color-accent-foreground: #1F2937; /* rich dark gray */
+
+    /* Status Colors */
+    --color-destructive: #DC2626; /* classic red */
+    --color-destructive-foreground: #FFFFFF; /* white */
+    --color-success: #059669; /* forest green */
+    --color-success-foreground: #FFFFFF; /* white */
+    --color-warning: #D97706; /* warm amber */
+    --color-warning-foreground: #FFFFFF; /* white */
+    --color-error: #DC2626; /* classic red */
+    --color-error-foreground: #FFFFFF; /* white */
+
+    /* Typography */
+    --font-heading: 'Inter', sans-serif;
+    --font-body: 'Inter', sans-serif;
+    --font-caption: 'Inter', sans-serif;
+    --font-data: 'JetBrains Mono', monospace;
+
+    /* Shadows */
+    --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.1);
+    --shadow-md: 0 4px 6px rgba(0, 0, 0, 0.1);
+    --shadow-lg: 0 10px 15px rgba(0, 0, 0, 0.1);
+
+    /* Border Radius */
+    --radius: 6px;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-body);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+  }
+}
+
+@layer components {
+  .text-data {
+    font-family: var(--font-data);
+  }
+}
